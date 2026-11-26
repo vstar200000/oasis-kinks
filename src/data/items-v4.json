@@ -1,6 +1,75 @@
 [
 	{
-		"category": "Types of Play",
+		"category": "Types of Play 1",
+		"description": "Sets of actions, or themes to the activity.",
+		"items": [
+			{
+				"name": "Bathing/Showering",
+				"description": "Intimacy in situations associated with getting clean."
+			},
+			{
+				"name": "Cuddling",
+				"description": "Engaging in close, affectionate physical contact, usually focused on comfort and emotional connection."
+			},
+			{
+				"name": "Cum Bath",
+				"description": "An excessive amount of semen is coated on a participant."
+			},
+			{
+				"name": "Dirty Talk",
+				"description": "Using explicit or provocative language during intimate activities."
+			},
+			{
+				"name": "Ear play",
+				"description": "Stimulation of the subject's ears for sexual pleasure.",
+				"extended": true
+			},
+			{
+				"name": "Exhibitionism",
+				"description": "Deriving sexual pleasure from exposing oneself to others."
+			},
+			{
+				"name": "Flexibility/Contortionism",
+				"description": "Engaging in sexual activities that involve extreme flexibility or contortion.",
+				"extended": true
+			},
+			{
+				"name": "Frotting",
+				"extended": true,
+				"description": "Rubbing genitals against each other for sexual pleasure."
+			},
+			{
+				"name": "Gender Transformation",
+				"extended": true,
+				"description": "A fantasy element where a character undergoes a partial or complete change in gender expression."
+			},
+			{
+				"name": "Incest",
+				"description": "A taboo relationship between close family members."
+			},
+			{
+				"name": "Magic",
+				"description": "Using magical abilities to manipulate objects or the environment for sexual purposes."
+			},
+			{
+				"name": "Transformation",
+				"extended": true,
+				"description": "A fantasy element where a character undergoes a significant change in form or appearance."
+			},
+			{
+				"name": "Tribadism/Scissoring",
+				"extended": true,
+				"description": "A sexual position where two participants rub their genitals together, typically involving vulvas."
+			},
+			{
+				"name": "Underwear Play",
+				"extended": true,
+				"description": "Involving underwear as a focus of sexual arousal or activity."
+			}
+		]
+	},
+	{
+		"category": "Types of Play 2",
 		"description": "Sets of actions, or themes to the activity.",
 		"items": [
 			{
@@ -8,10 +77,6 @@
 				"actor-subject": true,
 				"omit-extended": true,
 				"description": "Activities involving the anus, usually involving the actor penetrating the subject."
-			},
-			{
-				"name": "Bathing/Showering",
-				"description": "Intimacy in situations associated with getting clean."
 			},
 			{
 				"name": "Breeding",
@@ -29,26 +94,14 @@
 				"description": "Role-playing scenarios where consent is given in advance but appears to be absent during the act. The actor is the one disregarding the subject's apparent lack of consent."
 			},
 			{
-				"name": "Cuddling",
-				"description": "Engaging in close, affectionate physical contact, usually focused on comfort and emotional connection."
-			},
-			{
-				"name": "Cum Bath",
-				"description": "An excessive amount of semen is coated on a participant."
-			},
-			{
 				"name": "Cumflation",
 				"actor-subject": true,
 				"description": "The act of inflating a body part of the subject with semen."
 			},
 			{
-				"name": "Dirty Talk",
-				"description": "Using explicit or provocative language during intimate activities."
-			},
-			{
-				"name": "Ear play",
-				"description": "Stimulation of the subject's ears for sexual pleasure.",
-				"extended": true
+				"name": "Cumflation",
+				"actor-subject": true,
+				"description": "The act of inflating a body part of the subject with semen."
 			},
 			{
 				"name": "Edging",
@@ -66,15 +119,6 @@
 				"description": "Using electrical stimulation on the subject for sexual pleasure."
 			},
 			{
-				"name": "Exhibitionism",
-				"description": "Deriving sexual pleasure from exposing oneself to others."
-			},
-			{
-				"name": "Flexibility/Contortionism",
-				"description": "Engaging in sexual activities that involve extreme flexibility or contortion.",
-				"extended": true
-			},
-			{
 				"name": "Foot Play",
 				"actor-subject": true,
 				"description": "Sexual activities that involve the subject's feet."
@@ -85,19 +129,9 @@
 				"description": "A scenario where the subject is available for sexual activity at any time."
 			},
 			{
-				"name": "Frotting",
-				"extended": true,
-				"description": "Rubbing genitals against each other for sexual pleasure."
-			},
-			{
 				"name": "Gangbang",
 				"center-circle": true,
 				"description": "A sexual activity involving the center being the focus of multiple partners."
-			},
-			{
-				"name": "Gender Transformation",
-				"extended": true,
-				"description": "A fantasy element where a character undergoes a partial or complete change in gender expression."
 			},
 			{
 				"name": "Glory Hole",
@@ -118,16 +152,18 @@
 				"name": "Hypnotizing",
 				"actor-subject": true,
 				"description": "Using hypnosis to influence the subject's thoughts or actions for sexual purposes, typically playing with power dynamics."
-			},
+			}
+		]
+	},
+	{
+		"category": "Types of Play 3",
+		"description": "Sets of actions, or themes to the activity.",
+		"items": [
 			{
 				"name": "Ice Play",
 				"actor-subject": true,
 				"description": "Using ice or cold objects on the subject for sexual stimulation.",
 				"extended": true
-			},
-			{
-				"name": "Incest",
-				"description": "A taboo relationship between close family members."
 			},
 			{
 				"name": "Kabeshiri",
@@ -140,10 +176,6 @@
 				"actor-subject": true,
 				"description": "Play involving objects associated with danger, often used in a controlled way to create a sense of risk or danger while remaining safe. The actor uses these objects on the subject to create the desired effect.",
 				"extended": true
-			},
-			{
-				"name": "Magic",
-				"description": "Using magical abilities to manipulate objects or the environment for sexual purposes."
 			},
 			{
 				"name": "Milking Breasts",
@@ -197,21 +229,6 @@
 				"actor-subject": true,
 				"extended": true,
 				"description": "Provoking sexual arousal through playful or suggestive actions without immediate gratification, directed at the subject."
-			},
-			{
-				"name": "Transformation",
-				"extended": true,
-				"description": "A fantasy element where a character undergoes a significant change in form or appearance."
-			},
-			{
-				"name": "Tribadism/Scissoring",
-				"extended": true,
-				"description": "A sexual position where two participants rub their genitals together, typically involving vulvas."
-			},
-			{
-				"name": "Underwear Play",
-				"extended": true,
-				"description": "Involving underwear as a focus of sexual arousal or activity."
 			},
 			{
 				"name": "Vore",

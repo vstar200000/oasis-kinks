@@ -332,6 +332,7 @@
 			},
 			{
 				"name": "Spanking",
+				"omit-extended": true,
 				"description": "Striking the subject's buttocks for sexual arousal or discipline."
 			},
 			{
@@ -428,6 +429,7 @@
 			},
 			{
 				"name": "Impact Toys",
+				"omit-extended": true,
 				"description": "Objects used to strike the subject for sexual stimulation or discipline."
 			},
 			{
@@ -445,6 +447,30 @@
 			{
 				"name": "Restraints",
 				"description": "Devices used to restrict the subject's movement for sexual play or discipline."
+			}
+		]
+	},
+	{
+		"category": "Pain",
+		"description": "Erotic play that involves inflicting or experiencing pain for stimulation.",
+		"actor-subject": true,
+		"items": [
+			{
+				"name": "Impact Toys",
+				"omit-extended": true,
+				"description": "Objects used to strike the subject for sexual stimulation or discipline."
+			},
+			{
+				"name": "Spanking",
+				"description": "The act of striking the subject's butt for sexual stimulation or discipline."
+			},
+			{
+				"name": "Light Pain",
+				"description": "Mild forms of pain inflicted on the subject for sexual stimulation or discipline."
+			},
+			{
+				"name": "Heavy Pain",
+				"description": "Intense forms of pain inflicted on the subject for sexual stimulation or discipline."
 			}
 		]
 	},
